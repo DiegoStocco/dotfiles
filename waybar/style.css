@@ -21,7 +21,8 @@ tooltip label {
 }
 
 #workspaces button {
-    padding: 0 5px;
+    padding-left: 10px;
+    padding-right: 3px;
     background: transparent;
     color: white;
     border-bottom: 3px solid transparent;
