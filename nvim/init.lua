@@ -254,6 +254,9 @@ vim.g.vimtex_view_general_options = "--unique file:@pdf\\#src:@line@tex"
 vim.g.vimtex_indent_enabled = 0
 
 -- Custom keybindings
+vim.keymap.set({'n', 'v', 'i'}, '<S-Up>', '<Up>')
+vim.keymap.set({'n', 'v', 'i'}, '<S-Down>', '<Down>')
+
 vim.keymap.set('n', '<A-i>', '<CMD>lua require("FTerm").toggle()<CR>')
 vim.keymap.set('t', '<A-i>', '<C-\\><C-n><CMD>lua require("FTerm").toggle()<CR>')
 
